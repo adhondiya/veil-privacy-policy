@@ -1,0 +1,291 @@
+<title>Veil Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+
+<style>
+  :root {
+    --bg: #F5F6F8;
+    --surface: #FFFFFF;
+    --text: #1C1E22;
+    --text-muted: #565B66;
+    --border: #DFE2E8;
+    --accent: #3E5C9A;
+    --accent-soft: #EAEEF7;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15171B;
+      --surface: #1C1F25;
+      --text: #E8E9ED;
+      --text-muted: #9BA0AC;
+      --border: #2B2F37;
+      --accent: #93A6E0;
+      --accent-soft: #232A3D;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #15171B;
+    --surface: #1C1F25;
+    --text: #E8E9ED;
+    --text-muted: #9BA0AC;
+    --border: #2B2F37;
+    --accent: #93A6E0;
+    --accent-soft: #232A3D;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  header.doc-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 28px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    font-family: "Libre Franklin", system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: -0.01em;
+    color: var(--text);
+  }
+
+  .doc-meta {
+    font-family: "Libre Franklin", system-ui, sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  h1 {
+    font-family: "Libre Franklin", system-ui, sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+
+  .intro {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    max-width: 62ch;
+    margin: 0 0 40px;
+  }
+
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 48px;
+  }
+
+  nav.toc .toc-label {
+    font-family: "Libre Franklin", system-ui, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  nav.toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 20px;
+    font-family: "Libre Franklin", system-ui, sans-serif;
+    font-size: 0.92rem;
+  }
+
+  nav.toc a {
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  nav.toc a:hover,
+  nav.toc a:focus-visible {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  section {
+    margin: 0 0 40px;
+    scroll-margin-top: 24px;
+  }
+
+  h2 {
+    font-family: "Libre Franklin", system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 1.28rem;
+    letter-spacing: -0.01em;
+    color: var(--text);
+    margin: 0 0 14px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--accent);
+    flex: none;
+    transform: translateY(-2px);
+  }
+
+  p { margin: 0 0 14px; max-width: 68ch; }
+  p:last-child { margin-bottom: 0; }
+
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .callout {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 22px;
+    font-size: 0.98rem;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-family: "Libre Franklin", system-ui, sans-serif;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 520px) {
+    nav.toc ol { grid-template-columns: 1fr; }
+  }
+</style>
+
+<div class="wrap">
+
+  <header class="doc-head">
+    <span class="brand">Veil</span>
+    <span class="doc-meta">Privacy Policy · Updated December 15, 2026</span>
+  </header>
+
+  <h1>Privacy Policy — DRAFT FOR REVIEW</h1>
+  <p class="intro">Veil blocks distracting apps using Apple's on-device Screen Time frameworks. This page explains, in plain terms, what data the app touches and where it goes.</p>
+
+  <nav class="toc" aria-label="Table of contents">
+    <span class="toc-label">On this page</span>
+    <ol>
+      <li><a href="#overview">Data we collect</a></li>
+      <li><a href="#screen-time">Screen Time data</a></li>
+      <li><a href="#notifications">Notifications</a></li>
+      <li><a href="#logs">App activity logs</a></li>
+      <li><a href="#analytics">Usage analytics</a></li>
+      <li><a href="#purchases">Purchases</a></li>
+      <li><a href="#sharing">Data sharing</a></li>
+      <li><a href="#retention">Retention &amp; deletion</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <section id="overview">
+    <h2>Data we collect</h2>
+    <p>Veil is built to keep your data on your device. The only server Veil runs is for web subscriptions (described under Purchases), and it holds billing records only. Veil uses Meta App Events for ad measurement, described below. Usage analytics are optional, described below.</p>
+  </section>
+
+  <section id="screen-time">
+    <h2>Screen Time data</h2>
+    <p>When you choose apps or categories to block, that selection — and the resulting restrictions — are processed entirely on-device through Apple's Family Controls, Managed Settings, and Device Activity frameworks. Veil never sees which specific apps you use, your browsing activity, or raw screen-time data; Apple's frameworks handle selection and shielding without exposing that detail to the app or to us.</p>
+  </section>
+
+  <section id="notifications">
+    <h2>Notifications</h2>
+    <p>If you enable notifications, Veil schedules local, on-device reminders — for example, blocking status or check-in prompts. These are generated and delivered entirely on your device, not through a remote push service.</p>
+  </section>
+
+  <section id="logs">
+    <h2>App activity logs</h2>
+    <p>Veil keeps a local log of protection activity (such as when a block triggered or a check-in occurred) and any reflections you choose to record, so you can review your own history inside the app. This stays on your device — it isn't transmitted to us.</p>
+  </section>
+
+  <section id="analytics">
+    <h2>Optional usage analytics</h2>
+    <p>If you choose to share usage data, Veil sends which Veil screens and setup steps you use, your answer to “What have you tried before?”, whether you view, start, skip or restore a trial or subscription and which plan, the settings you change in Veil, the times the shield goes up, a nudge is sent, or one of your Shortcuts runs, and basic device details (model, iOS version, language, time zone, app version) to PostHog, under a random ID. It isn't linked to your name or Apple Account. When a closing Shortcut runs, the report says which app it was for (for example, that you closed TikTok). It never includes how long you used anything, your reflections, or your name. These PostHog usage analytics are not sent unless you agree, and you can stop at any time in Settings → Analytics.</p>
+    <p>See <a href="https://posthog.com/privacy">PostHog's privacy policy</a> for how they process this data on our behalf. This data is stored on PostHog's servers in the United States, wherever you live.</p>
+  </section>
+
+  <section id="meta">
+    <h2>Meta App Events</h2>
+    <p>Veil uses Meta's Facebook SDK to measure how its ads lead to app installs, launches and App Store purchases. When automatic App Events is enabled, Meta may receive those events and associated event and device information.</p>
+    <p>Meta measurement can start before you answer the sharing prompt. Selecting "Don't Share" or turning off "Share Usage Data" in Settings stops automatic App Event logging. See <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a> for how Meta handles information.</p>
+    <p><strong>Review before publication:</strong> Verify the data Meta actually receives, its uses and retention, the opt-out behavior, and all other sections of this policy.</p>
+  </section>
+  
+  <section id="purchases">
+    <h2>Purchases</h2>
+    <p>Veil uses <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat</a> to manage subscriptions and in-app purchases through the App Store. RevenueCat receives the purchase and subscription information needed to validate your subscription — it does not receive your name, screen-time data, or app-usage history.</p>
+    <p>In the United States you can also subscribe on the web. Payment is handled by <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a>, which collects your card or wallet details and billing email directly; Veil never receives your card number. To keep a web subscription across reinstalls and new iPhones, Veil asks you to Sign in with Apple at checkout. Our billing server, hosted on <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a>, stores a random Veil account ID, the Apple sign-in identifier and any email Apple shares (which can be a private relay address), your Stripe customer and subscription IDs, the plan, its status, and its trial, renewal and cancellation dates.</p>
+    <p class="callout">See the privacy policies of <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat</a>, <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a> and <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a> for how they handle this data.</p>
+  </section>
+
+  <section id="sharing">
+    <h2>Data sharing</h2>
+    <p>We share information with RevenueCat, Stripe and Supabase for purchases and subscriptions; with PostHog for optional usage analytics; and with Meta for ad measurement, as described above. We may also share information as required by law.</p>
+  </section>
+
+  <section id="retention">
+    <h2>Retention &amp; deletion</h2>
+    <p>Because your data lives locally, deleting the app removes your locally stored data — app selections, activity logs, reflections. If you have a subscription, RevenueCat, Apple and (for web subscriptions) Stripe and our billing server retain transaction and account records as required for purchase support and legal or tax compliance. To delete your web billing account, contact us below.</p>
+  </section>
+
+  <section id="children">
+    <h2>Children's privacy</h2>
+    <p>Veil is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
+  </section>
+
+  <section id="changes">
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy from time to time. Changes will be posted on this page with an updated "Last updated" date.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy? Reach us at <a href="mailto:support@getveilapp.com">support@getveilapp.com</a>.</p>
+  </section>
+
+  <footer>
+    Veil — screen-time protection built on Apple's Screen Time frameworks.
+  </footer>
+
+</div>
